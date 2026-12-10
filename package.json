@@ -13,6 +13,9 @@
     "package:linux": "electron-builder build --linux"
   },
   "packageManager": "pnpm@11.1.0",
+  "engines": {
+    "node": ">=22.22.2"
+  },
   "author": "Carlos Mur",
   "license": "MIT",
   "devDependencies": {
